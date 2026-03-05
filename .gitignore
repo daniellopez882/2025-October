@@ -1,0 +1,7 @@
+# Git ignore file
+*.ps1
+.vscode/
+node_modules/
+dist/
+build/
+.env
